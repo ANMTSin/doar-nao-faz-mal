@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Esperança África | Doações Humanitárias</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+  <div class="banner">
+    <div class="banner-overlay">
+      <h1>Esperança África</h1>
+      <p>Ajudando crianças em situação de vulnerabilidade.</p>
+      <a href="#doar" class="btn">Quero Ajudar</a>
+    </div>
+  </div>
+</header>
+
+<nav>
+  <ul>
+    <li><a href="#missao">Missão</a></li>
+    <li><a href="#projetos">Projetos</a></li>
+    <li><a href="#doar">Doar</a></li>
+  </ul>
+</nav>
+
+<section id="missao">
+  <h2>Nossa Missão</h2>
+  <p>Levar esperança para crianças africanas.</p>
+</section>
+
+<section id="projetos">
+  <h2>O que fazemos</h2>
+  <div class="grid">
+    <div class="card">🍽️ Alimentação</div>
+    <div class="card">📚 Educação</div>
+    <div class="card">🩺 Saúde</div>
+  </div>
+</section>
+
+<section id="doar">
+  <div class="donation-box">
+    <h2>Faça uma Doação</h2>
+    <button onclick="abrirPix()">Doar</button>
+  </div>
+</section>
+
+<div class="modal" id="modalPix">
+  <div class="modal-content">
+    <h3>Pix (Simulação)</h3>
+    <div class="pix-box" id="pixKey">74494d41-2ce2-4326-91ad-3113dfbad448</div>
+    <button onclick="copiarPixFallback()">Copiar chave</button>
+    <button onclick="fecharPix()">Fechar</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
